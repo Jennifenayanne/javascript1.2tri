@@ -1,1 +1,10 @@
-// revisão
+// Revisão
+
+//Tipos primitivo
+
+//Numeros
+let numeros = 30
+let decimal = 20.30
+// Sting
+
+let nome = 'não sei, você não sabe?'

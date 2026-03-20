@@ -8,3 +8,23 @@ let decimal = 20.30
 // Sting
 
 let nome = 'não sei, você não sabe?'
+let nome1 =  'NÃO SEI, VOCÊ NÃo SABE?'
+
+console.log(nome === nome1): // Falso
+
+
+const inpuMinusculo = nome1.toLowerCase();
+
+console.log(nome === inpuMinuscolu); // true
+
+const senha =  "minhaSenha123"
+console.log(senha.length) // 13 caracteristica
+
+// Boleanos
+
+let nv = true;
+let nz = false;
+
+if(nv!==nz){
+    console.log('nv é diferente, pois ele é ${nv})
+}
